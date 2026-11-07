@@ -93,7 +93,7 @@ export async function createPost(
     .from("posts")
     .insert({
       user_id: user.id,
-      location: input.location || null,
+      location: input.location?.trim() || null,
       description: input.description,
       image_url: input.image_url || null,
     })

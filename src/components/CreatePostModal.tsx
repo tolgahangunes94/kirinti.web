@@ -93,7 +93,7 @@ export default function CreatePostModal({
                 htmlFor="location"
                 className="text-xs font-medium text-muted"
               >
-                Konum / Bölge
+                Konum / Bölge (isteğe bağlı)
               </label>
               <input
                 id="location"
